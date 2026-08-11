@@ -74,24 +74,24 @@ navigationLinks.forEach(link => {
    CONTACT FORM
 ===================================================== */
 
-const contactForm =
-    document.querySelector(".contact-form");
+// const contactForm =
+//     document.querySelector(".contact-form");
 
 
-contactForm.addEventListener("submit", (event) => {
+// contactForm.addEventListener("submit", (event) => {
 
-    event.preventDefault();
+//     event.preventDefault();
 
-    const name =
-        document.getElementById("name").value;
+//     const name =
+//         document.getElementById("name").value;
 
-    alert(
-        `Thanks ${name}! Your message has been received.`
-    );
+//     alert(
+//         `Thanks ${name}! Your message has been received.`
+//     );
 
-    contactForm.reset();
+//     contactForm.reset();
 
-});
+// });
 
 
 /* =====================================================
